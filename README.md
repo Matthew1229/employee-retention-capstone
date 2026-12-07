@@ -1,6 +1,5 @@
 
 README.md
- Copy README
 # ISM2411 Capstone Employee Retention Analysis
 
 [![Capstone video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=PPfIIFOsBFo)
